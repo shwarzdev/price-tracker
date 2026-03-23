@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Example Product",
+      "url": "https://example.com/product",
+      "selector": ".price",
+      "target_price": 49.99,
+      "added": "2024-01-15T10:30:00",
+      "last_checked": "2024-01-15T11:00:00",
+      "last_price": 59.99,
+      "history": [
+        {"price": 64.99, "timestamp": "2024-01-15T10:30:00"},
+        {"price": 59.99, "timestamp": "2024-01-15T11:00:00"}
+      ],
+      "alerted": false
+    }
+  ]
+}
